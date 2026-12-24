@@ -1,0 +1,12 @@
+obs 8464 1987-05-20 2026-12-22
+full ADF p=0.0021 coint p=0.0002 half-life=21.6 d
+2015+ ADF p=0.0000 coint p=0.0000 half-life=5.2 d
+cost 0 {'start': '1992-01-02', 'end': '2026-12-22', 'sharpe': 1.81, 'total_usd_bbl': np.float64(986.7), 'max_dd_usd_bbl': np.float64(-22.6), 'trades': 914}
+cost 0.02 {'start': '1992-01-02', 'end': '2026-12-22', 'sharpe': 1.72, 'total_usd_bbl': np.float64(942.5), 'max_dd_usd_bbl': np.float64(-22.6), 'trades': 904}
+cost 0.04 {'start': '1992-01-02', 'end': '2026-12-22', 'sharpe': 1.62, 'total_usd_bbl': np.float64(885.1), 'max_dd_usd_bbl': np.float64(-22.6), 'trades': 875}
+cost 0.1 {'start': '1992-01-02', 'end': '2026-12-22', 'sharpe': 1.44, 'total_usd_bbl': np.float64(782.2), 'max_dd_usd_bbl': np.float64(-22.6), 'trades': 804}
+1992 2009 {'start': '1992-01-02', 'end': '2009-12-31', 'sharpe': 2.27, 'total_usd_bbl': np.float64(396.8), 'max_dd_usd_bbl': np.float64(-18.2), 'trades': 397}
+2010 2019 {'start': '2010-01-04', 'end': '2019-12-31', 'sharpe': 1.65, 'total_usd_bbl': np.float64(233.2), 'max_dd_usd_bbl': np.float64(-20.2), 'trades': 276}
+2020 2026 {'start': '2020-01-02', 'end': '2026-12-22', 'sharpe': 1.29, 'total_usd_bbl': np.float64(255.1), 'max_dd_usd_bbl': np.float64(-22.6), 'trades': 204}
+ex Mar-May 2020 sharpe 1.78
+extra 1-day delay sharpe 0.3
